@@ -28,7 +28,7 @@ local profile = os.getenv 'NVIM_PROFILE'
 if not profile then
   local cwd = vim.fn.getcwd()
   -- Check if we are in the notes directory (adjust path string as needed)
-  if cwd:find('mydir/notes') then
+  if cwd:find('/my/notes') then
     profile = 'notes'
   else
     profile = 'ide'
