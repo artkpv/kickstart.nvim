@@ -27,6 +27,8 @@ return {
       local servers = {
         tectonic = {},
         bashls = {},
+        basedpyright = {},
+        ruff = {},
         -- LaTeX LSP
         texlab = {
           keys = {
